@@ -20,7 +20,7 @@ env:
 
 jobs:
   update:
-    runs-on: ubuntu-24.04   # pinned so a runner-image switch can't surprise you
+    runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
